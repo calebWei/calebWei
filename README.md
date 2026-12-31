@@ -1,31 +1,28 @@
-# Profile
+# Hi, I'm Caleb
+
 ![image](https://github.com/calebWei/calebWei/assets/100410646/7ac71ea9-8319-48f5-9f83-15d28e8be98b)
 
-## Bio
+I'm a full-stack software engineer based in Auckland. I studied at the University of Auckland, and now I build access control products with the amazing people at ICT.
 
-2024 University of Auckland software engineering graduate, currently working with the amazing people at ICT!
-My passion lies in full-stack development, especially when it comes to building simple tools with the potential to bring value to many.
-Currently developing my skills further in backend desing & development.
+These days I mostly work on cloud products, and on finding better ways to build and ship them with AI. I have a soft spot for simple tools that make life easier for a lot of people.
 
-## Technologies & Experiences
+When I'm not coding, I'm usually out taking photos or 3D printing something.
 
-- 2022: Java, JavaFX, R, Embedded C, Agile
-- 2023: SQL, C, OpenGL, Python, REST API, Android Studios, Figma, Node.js, React
-- 2024: Next.js, Prisma, MongoDB, Unity, C# Selenium, TDD, HCI
-- 2025: C# .Net, Blazer, Azure. Kubernetes, Docker
+You can find more about me at [cwei.page](https://cwei.page) or on [LinkedIn](https://www.linkedin.com/in/caleb-wei/).
+
+## Tech I've worked with
+
+- **2026:** Rust, React, AWS, Terraform, GitHub Actions, Claude Code
+- **2025:** C#, .NET, EF Core, Blazor, GraphQL, PostgreSQL, OAuth 2.0
+- **2024:** Next.js, TypeScript, Prisma, MongoDB, Playwright
+- **Before that:** Java, Python, C, SQL, Android
 
 ## Projects
 
-Some personal and academic projects from the past:
-
-1. [Cryptography web game](https://purrlock-holme-s-cryptography-agency.onrender.com/) - solve puzzles as a cat detective. 
-- Full-stack app for monitoring baby conditions, aiding nurses and parents.
-- Research in the use of prompt engineering in grading student programming assignemnts.
-- A* algorithm for CPU task scheduling with interactive JavaFX visualization.
-- Native Android app for browsing and purchasing football team shirts.
-- JavaFX game integrating quick-draw AI-based machine learning predictions.
-- Python-based barcode detection algorithm utilizing image processing techniques.
-- Discord bot for scheduling and managing movie nights.
-- Customized Arch Linux system for personal workflow.
-- CLI-based blackjack game using OOP patterns for dynamic bot behavior.
-- (WIP) JavaFX pomodoro timer app with enhanced study-tracking features.
+- [**SpotifyMCP**](https://github.com/calebWei/SpotifyMCP): ask Claude to find music, build playlists and control Spotify
+- [**Purrlock Holmes**](https://github.com/UOA-CS732-SE750-Students-2024/project-group-lively-lions): a browser game where a cat detective cracks ciphers, made in a team of six
+- [**Project A\***](https://github.com/calebWei/Project-A-Star): finds the shortest schedule for dependent tasks across several processors
+- [**QuickDraw**](https://github.com/calebWei/QuickDraw): a drawing game that guesses your sketch as you draw
+- [**Fanzone**](https://github.com/calebWei/Fanzone): an Android shop for football shirts
+- **PhotoWall** (private): an invite-only photo gallery that turns trips into one long timeline
+- **Baby Healthcare Dashboard** (private): a university capstone that helps nurses and parents follow a baby's growth
